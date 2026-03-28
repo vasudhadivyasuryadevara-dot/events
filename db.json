@@ -1,0 +1,151 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "name": "KL University Alumni Meet",
+      "date": "2026-02-15",
+      "description": "Annual alumni networking and interaction program.",
+      "venue": "Main Auditorium"
+    },
+    {
+      "id": "2",
+      "name": "National Level Coding Hackathon",
+      "date": "2026-03-25",
+      "description": "24-hour competitive coding event for engineering students.",
+      "venue": "CSE Block Lab Complex"
+    },
+    {
+      "id": "3",
+      "name": "Annual Cultural Fest - Samyak",
+      "date": "2026-03-12",
+      "description": "University-wide cultural competitions and performances.",
+      "venue": "Open Air Theatre"
+    },
+    {
+      "id": "4",
+      "name": "AI & Machine Learning Workshop",
+      "date": "2026-03-02",
+      "description": "Hands-on workshop on Artificial Intelligence technologies.",
+      "venue": "Seminar Hall - Block C"
+    },
+    {
+      "id": "5",
+      "name": "Sports Day Championship",
+      "date": "2026-02-06",
+      "description": "Inter-department sports competitions.",
+      "venue": "University Sports Ground"
+    },
+    {
+      "id": "1772089769099",
+      "name": "Cultural Fest",
+      "date": "2026-02-23",
+      "description": "it is",
+      "venue": "Seminar hall R&D"
+    },
+    {
+      "id": "1772089794050",
+      "name": "Cultural Fest",
+      "date": "2026-02-23",
+      "description": "uvj",
+      "venue": "Seminar hall R&D"
+    },
+    {
+      "id": "b013",
+      "name": "Frontend Workshop",
+      "date": "2026-02-26",
+      "description": "it is about frontend",
+      "venue": "rose hall"
+    },
+    {
+      "id": "3d65",
+      "name": "KL University Alumni Meet",
+      "date": "2026-02-27",
+      "description": "it is about klu",
+      "venue": "Main Auditorium"
+    },
+    {
+  "id": "2001",
+  "name": "Cloud Computing Seminar",
+  "date": "2026-03-28",
+  "description": "Introduction to cloud platforms like AWS and Azure.",
+  "venue": "Seminar Hall - Block A"
+},
+{
+  "id": "2002",
+  "name": "Technical Quiz Competition",
+  "date": "2026-03-28",
+  "description": "Quiz on programming, AI, and general tech topics.",
+  "venue": "Room 204 - CSE Block"
+},
+{
+  "id": "3001",
+  "name": "Robotics Workshop",
+  "date": "2026-04-02",
+  "description": "Hands-on session on building and programming robots.",
+  "venue": "Robotics Lab"
+},
+{
+  "id": "3002",
+  "name": "Startup Pitch Event",
+  "date": "2026-04-05",
+  "description": "Students present startup ideas to investors and faculty.",
+  "venue": "Main Auditorium"
+},
+{
+  "id": "3003",
+  "name": "Cybersecurity Awareness Program",
+  "date": "2026-04-08",
+  "description": "Learn about ethical hacking and data protection.",
+  "venue": "Seminar Hall - Block B"
+},
+{
+  "id": "3004",
+  "name": "Hackathon Finale",
+  "date": "2026-04-12",
+  "description": "Final round of 48-hour coding hackathon.",
+  "venue": "CSE Labs"
+},
+{
+  "id": "3005",
+  "name": "Guest Lecture on AI",
+  "date": "2026-04-15",
+  "description": "Industry expert talk on latest AI trends.",
+  "venue": "Conference Hall"
+},
+{
+  "id": "3006",
+  "name": "Photography Contest",
+  "date": "2026-04-18",
+  "description": "Campus-wide photography competition.",
+  "venue": "Open Grounds"
+},
+{
+  "id": "3007",
+  "name": "Coding Bootcamp",
+  "date": "2026-04-20",
+  "description": "Intensive training on data structures and algorithms.",
+  "venue": "Lab 3 - IT Block"
+},
+{
+  "id": "3008",
+  "name": "Entrepreneurship Workshop",
+  "date": "2026-04-22",
+  "description": "Learn how to build and scale startups.",
+  "venue": "R&D Block"
+},
+{
+  "id": "3009",
+  "name": "Music Night",
+  "date": "2026-04-25",
+  "description": "Live music performances by student bands.",
+  "venue": "Open Air Theatre"
+},
+{
+  "id": "3010",
+  "name": "Sports Tournament Finals",
+  "date": "2026-04-28",
+  "description": "Final matches of inter-college sports competition.",
+  "venue": "University Sports Ground"
+}
+  ]
+}
